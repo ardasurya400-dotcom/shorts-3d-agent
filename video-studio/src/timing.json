@@ -1,0 +1,858 @@
+{
+ "duration": 60.46,
+ "has_audio": true,
+ "sentences": [
+  {
+   "text": "Waktu umur 18 tahun, kalian biasanya lagi sibuk ngapain?",
+   "start": 0.0,
+   "end": 3.14,
+   "highlight": [
+    "umur 18 tahun",
+    "sibuk ngapain"
+   ],
+   "words": [
+    {
+     "w": "Waktu",
+     "s": 0.0,
+     "e": 0.24
+    },
+    {
+     "w": "umur",
+     "s": 0.24,
+     "e": 0.6
+    },
+    {
+     "w": "18",
+     "s": 0.6,
+     "e": 0.92
+    },
+    {
+     "w": "tahun,",
+     "s": 0.92,
+     "e": 1.46
+    },
+    {
+     "w": "kalian",
+     "s": 1.76,
+     "e": 1.94
+    },
+    {
+     "w": "biasanya",
+     "s": 1.94,
+     "e": 2.34
+    },
+    {
+     "w": "lagi",
+     "s": 2.34,
+     "e": 2.56
+    },
+    {
+     "w": "sibuk",
+     "s": 2.56,
+     "e": 2.8
+    },
+    {
+     "w": "ngapain?",
+     "s": 2.8,
+     "e": 3.14
+    }
+   ]
+  },
+  {
+   "text": "Remaja ini justru bikin gempar dunia karena resmi jadi profesor termuda dalam sejarah!",
+   "start": 3.78,
+   "end": 9.72,
+   "highlight": [
+    "bikin gempar",
+    "profesor termuda"
+   ],
+   "words": [
+    {
+     "w": "Remaja",
+     "s": 3.78,
+     "e": 4.12
+    },
+    {
+     "w": "ini",
+     "s": 4.12,
+     "e": 4.32
+    },
+    {
+     "w": "justru",
+     "s": 4.32,
+     "e": 4.86
+    },
+    {
+     "w": "bikin",
+     "s": 4.86,
+     "e": 5.32
+    },
+    {
+     "w": "gempar",
+     "s": 5.32,
+     "e": 5.68
+    },
+    {
+     "w": "dunia",
+     "s": 5.68,
+     "e": 6.16
+    },
+    {
+     "w": "karena",
+     "s": 6.16,
+     "e": 6.6
+    },
+    {
+     "w": "resmi",
+     "s": 6.6,
+     "e": 7.14
+    },
+    {
+     "w": "jadi",
+     "s": 7.14,
+     "e": 7.36
+    },
+    {
+     "w": "profesor",
+     "s": 7.36,
+     "e": 7.84
+    },
+    {
+     "w": "termuda",
+     "s": 7.84,
+     "e": 8.24
+    },
+    {
+     "w": "dalam",
+     "s": 8.24,
+     "e": 8.78
+    },
+    {
+     "w": "sejarah!",
+     "s": 8.78,
+     "e": 9.72
+    }
+   ]
+  },
+  {
+   "text": "Namanya Nathan Thomas, pemuda genius yang berhasil memecahkan rekor dunia di usia sangat muda.",
+   "start": 10.02,
+   "end": 15.88,
+   "highlight": [
+    "Nathan Thomas",
+    "rekor dunia"
+   ],
+   "words": [
+    {
+     "w": "Namanya",
+     "s": 10.02,
+     "e": 10.42
+    },
+    {
+     "w": "Nathan",
+     "s": 10.42,
+     "e": 10.74
+    },
+    {
+     "w": "Thomas,",
+     "s": 10.74,
+     "e": 11.04
+    },
+    {
+     "w": "pemuda",
+     "s": 11.54,
+     "e": 11.78
+    },
+    {
+     "w": "genius",
+     "s": 11.78,
+     "e": 12.0
+    },
+    {
+     "w": "yang",
+     "s": 12.0,
+     "e": 12.32
+    },
+    {
+     "w": "berhasil",
+     "s": 12.32,
+     "e": 12.9
+    },
+    {
+     "w": "memecahkan",
+     "s": 12.9,
+     "e": 13.42
+    },
+    {
+     "w": "rekor",
+     "s": 13.42,
+     "e": 13.68
+    },
+    {
+     "w": "dunia",
+     "s": 13.68,
+     "e": 14.18
+    },
+    {
+     "w": "di",
+     "s": 14.18,
+     "e": 14.56
+    },
+    {
+     "w": "usia",
+     "s": 14.56,
+     "e": 14.98
+    },
+    {
+     "w": "sangat",
+     "s": 14.98,
+     "e": 15.38
+    },
+    {
+     "w": "muda.",
+     "s": 15.38,
+     "e": 15.88
+    }
+   ]
+  },
+  {
+   "text": "Dia berhasil meraih gelar profesor dan mengajar mahasiswa yang usianya jauh lebih tua!",
+   "start": 16.26,
+   "end": 21.42,
+   "highlight": [
+    "gelar profesor",
+    "lebih tua"
+   ],
+   "words": [
+    {
+     "w": "Dia",
+     "s": 16.26,
+     "e": 16.5
+    },
+    {
+     "w": "berhasil",
+     "s": 16.5,
+     "e": 16.82
+    },
+    {
+     "w": "meraih",
+     "s": 16.82,
+     "e": 17.08
+    },
+    {
+     "w": "gelar",
+     "s": 17.08,
+     "e": 17.26
+    },
+    {
+     "w": "profesor",
+     "s": 17.26,
+     "e": 17.8
+    },
+    {
+     "w": "dan",
+     "s": 17.8,
+     "e": 18.04
+    },
+    {
+     "w": "mengajar",
+     "s": 18.04,
+     "e": 18.58
+    },
+    {
+     "w": "mahasiswa",
+     "s": 18.58,
+     "e": 19.38
+    },
+    {
+     "w": "yang",
+     "s": 19.38,
+     "e": 19.64
+    },
+    {
+     "w": "usianya",
+     "s": 19.64,
+     "e": 20.32
+    },
+    {
+     "w": "jauh",
+     "s": 20.32,
+     "e": 20.98
+    },
+    {
+     "w": "lebih",
+     "s": 20.98,
+     "e": 21.18
+    },
+    {
+     "w": "tua!",
+     "s": 21.18,
+     "e": 21.42
+    }
+   ]
+  },
+  {
+   "text": "Tapi, apa sih rahasia di balik otak geniusnya?",
+   "start": 22.0,
+   "end": 24.6,
+   "highlight": [
+    "rahasia",
+    "otak geniusnya"
+   ],
+   "words": [
+    {
+     "w": "Tapi,",
+     "s": 22.0,
+     "e": 22.32
+    },
+    {
+     "w": "apa",
+     "s": 22.32,
+     "e": 23.04
+    },
+    {
+     "w": "sih",
+     "s": 23.04,
+     "e": 23.24
+    },
+    {
+     "w": "rahasia",
+     "s": 23.24,
+     "e": 23.6
+    },
+    {
+     "w": "di",
+     "s": 23.6,
+     "e": 23.76
+    },
+    {
+     "w": "balik",
+     "s": 23.76,
+     "e": 23.94
+    },
+    {
+     "w": "otak",
+     "s": 23.94,
+     "e": 24.14
+    },
+    {
+     "w": "geniusnya?",
+     "s": 24.14,
+     "e": 24.6
+    }
+   ]
+  },
+  {
+   "text": "Di usia remaja, otak manusia sebenarnya berada di puncak masa neuroplastisitas.",
+   "start": 25.15,
+   "end": 30.1,
+   "highlight": [
+    "puncak masa",
+    "neuroplastisitas"
+   ],
+   "words": [
+    {
+     "w": "Di",
+     "s": 25.15,
+     "e": 25.54
+    },
+    {
+     "w": "usia",
+     "s": 25.54,
+     "e": 25.78
+    },
+    {
+     "w": "remaja,",
+     "s": 25.78,
+     "e": 26.2
+    },
+    {
+     "w": "otak",
+     "s": 26.54,
+     "e": 26.68
+    },
+    {
+     "w": "manusia",
+     "s": 26.68,
+     "e": 27.04
+    },
+    {
+     "w": "sebenarnya",
+     "s": 27.04,
+     "e": 27.48
+    },
+    {
+     "w": "berada",
+     "s": 27.48,
+     "e": 27.8
+    },
+    {
+     "w": "di",
+     "s": 27.8,
+     "e": 27.98
+    },
+    {
+     "w": "puncak",
+     "s": 27.98,
+     "e": 28.54
+    },
+    {
+     "w": "masa",
+     "s": 28.54,
+     "e": 28.94
+    },
+    {
+     "w": "neuroplastisitas.",
+     "s": 28.94,
+     "e": 30.1
+    }
+   ]
+  },
+  {
+   "text": "Neuroplastisitas adalah kemampuan otak untuk membentuk koneksi saraf baru dengan sangat cepat.",
+   "start": 30.78,
+   "end": 35.72,
+   "highlight": [
+    "kemampuan otak",
+    "koneksi saraf"
+   ],
+   "words": [
+    {
+     "w": "Neuroplastisitas",
+     "s": 30.78,
+     "e": 31.56
+    },
+    {
+     "w": "adalah",
+     "s": 31.56,
+     "e": 31.9
+    },
+    {
+     "w": "kemampuan",
+     "s": 31.9,
+     "e": 32.46
+    },
+    {
+     "w": "otak",
+     "s": 32.46,
+     "e": 32.86
+    },
+    {
+     "w": "untuk",
+     "s": 32.86,
+     "e": 33.28
+    },
+    {
+     "w": "membentuk",
+     "s": 33.28,
+     "e": 33.72
+    },
+    {
+     "w": "koneksi",
+     "s": 33.72,
+     "e": 34.02
+    },
+    {
+     "w": "saraf",
+     "s": 34.02,
+     "e": 34.32
+    },
+    {
+     "w": "baru",
+     "s": 34.32,
+     "e": 34.52
+    },
+    {
+     "w": "dengan",
+     "s": 34.52,
+     "e": 34.7
+    },
+    {
+     "w": "sangat",
+     "s": 34.7,
+     "e": 35.28
+    },
+    {
+     "w": "cepat.",
+     "s": 35.28,
+     "e": 35.72
+    }
+   ]
+  },
+  {
+   "text": "Setiap informasi yang dipelajari diserap seperti spons yang menyerap air.",
+   "start": 36.18,
+   "end": 39.7,
+   "highlight": [
+    "informasi",
+    "seperti spons"
+   ],
+   "words": [
+    {
+     "w": "Setiap",
+     "s": 36.18,
+     "e": 36.5
+    },
+    {
+     "w": "informasi",
+     "s": 36.5,
+     "e": 36.94
+    },
+    {
+     "w": "yang",
+     "s": 36.94,
+     "e": 37.08
+    },
+    {
+     "w": "dipelajari",
+     "s": 37.08,
+     "e": 37.48
+    },
+    {
+     "w": "diserap",
+     "s": 37.48,
+     "e": 38.16
+    },
+    {
+     "w": "seperti",
+     "s": 38.16,
+     "e": 38.54
+    },
+    {
+     "w": "spons",
+     "s": 38.54,
+     "e": 38.94
+    },
+    {
+     "w": "yang",
+     "s": 38.94,
+     "e": 39.22
+    },
+    {
+     "w": "menyerap",
+     "s": 39.22,
+     "e": 39.48
+    },
+    {
+     "w": "air.",
+     "s": 39.48,
+     "e": 39.7
+    }
+   ]
+  },
+  {
+   "text": "Nathan memanfaatkan masa emas ini dengan fokus mendalam pada bidang matematika dan sains sejak dini.",
+   "start": 40.22,
+   "end": 46.12,
+   "highlight": [
+    "masa emas",
+    "matematika dan sains"
+   ],
+   "words": [
+    {
+     "w": "Nathan",
+     "s": 40.22,
+     "e": 40.62
+    },
+    {
+     "w": "memanfaatkan",
+     "s": 40.62,
+     "e": 41.14
+    },
+    {
+     "w": "masa",
+     "s": 41.14,
+     "e": 41.34
+    },
+    {
+     "w": "emas",
+     "s": 41.34,
+     "e": 41.58
+    },
+    {
+     "w": "ini",
+     "s": 41.58,
+     "e": 41.74
+    },
+    {
+     "w": "dengan",
+     "s": 41.74,
+     "e": 41.96
+    },
+    {
+     "w": "fokus",
+     "s": 41.96,
+     "e": 42.42
+    },
+    {
+     "w": "mendalam",
+     "s": 42.42,
+     "e": 42.96
+    },
+    {
+     "w": "pada",
+     "s": 42.96,
+     "e": 43.24
+    },
+    {
+     "w": "bidang",
+     "s": 43.24,
+     "e": 43.5
+    },
+    {
+     "w": "matematika",
+     "s": 43.5,
+     "e": 44.06
+    },
+    {
+     "w": "dan",
+     "s": 44.06,
+     "e": 44.46
+    },
+    {
+     "w": "sains",
+     "s": 44.46,
+     "e": 44.82
+    },
+    {
+     "w": "sejak",
+     "s": 44.82,
+     "e": 45.38
+    },
+    {
+     "w": "dini.",
+     "s": 45.38,
+     "e": 46.12
+    }
+   ]
+  },
+  {
+   "text": "Ia tidak hanya menghafal rumus, tapi melatih otaknya menyelesaikan masalah kompleks setiap hari.",
+   "start": 46.14,
+   "end": 51.12,
+   "highlight": [
+    "melatih otaknya",
+    "masalah kompleks"
+   ],
+   "words": [
+    {
+     "w": "Ia",
+     "s": 46.14,
+     "e": 46.3
+    },
+    {
+     "w": "tidak",
+     "s": 46.3,
+     "e": 46.44
+    },
+    {
+     "w": "hanya",
+     "s": 46.44,
+     "e": 46.62
+    },
+    {
+     "w": "menghafal",
+     "s": 46.62,
+     "e": 46.96
+    },
+    {
+     "w": "rumus,",
+     "s": 46.96,
+     "e": 47.48
+    },
+    {
+     "w": "tapi",
+     "s": 47.66,
+     "e": 47.84
+    },
+    {
+     "w": "melatih",
+     "s": 47.84,
+     "e": 48.3
+    },
+    {
+     "w": "otaknya",
+     "s": 48.3,
+     "e": 48.88
+    },
+    {
+     "w": "menyelesaikan",
+     "s": 48.88,
+     "e": 49.44
+    },
+    {
+     "w": "masalah",
+     "s": 49.44,
+     "e": 49.76
+    },
+    {
+     "w": "kompleks",
+     "s": 49.76,
+     "e": 50.22
+    },
+    {
+     "w": "setiap",
+     "s": 50.22,
+     "e": 50.88
+    },
+    {
+     "w": "hari.",
+     "s": 50.88,
+     "e": 51.12
+    }
+   ]
+  },
+  {
+   "text": "Artinya, otak kalian juga punya potensi luar biasa yang sama jika terus dilatih dengan konsisten!",
+   "start": 51.12,
+   "end": 56.22,
+   "highlight": [
+    "potensi luar biasa",
+    "dilatih"
+   ],
+   "words": [
+    {
+     "w": "Artinya,",
+     "s": 51.12,
+     "e": 52.04
+    },
+    {
+     "w": "otak",
+     "s": 52.38,
+     "e": 52.64
+    },
+    {
+     "w": "kalian",
+     "s": 52.64,
+     "e": 52.82
+    },
+    {
+     "w": "juga",
+     "s": 52.82,
+     "e": 53.02
+    },
+    {
+     "w": "punya",
+     "s": 53.02,
+     "e": 53.24
+    },
+    {
+     "w": "potensi",
+     "s": 53.24,
+     "e": 53.64
+    },
+    {
+     "w": "luar",
+     "s": 53.64,
+     "e": 53.82
+    },
+    {
+     "w": "biasa",
+     "s": 53.82,
+     "e": 54.1
+    },
+    {
+     "w": "yang",
+     "s": 54.1,
+     "e": 54.26
+    },
+    {
+     "w": "sama",
+     "s": 54.26,
+     "e": 54.58
+    },
+    {
+     "w": "jika",
+     "s": 54.58,
+     "e": 55.12
+    },
+    {
+     "w": "terus",
+     "s": 55.12,
+     "e": 55.28
+    },
+    {
+     "w": "dilatih",
+     "s": 55.28,
+     "e": 55.58
+    },
+    {
+     "w": "dengan",
+     "s": 55.58,
+     "e": 55.76
+    },
+    {
+     "w": "konsisten!",
+     "s": 55.76,
+     "e": 56.22
+    }
+   ]
+  },
+  {
+   "text": "Jadi, potensi besar apa yang mau kalian kembangkan mulai hari ini?",
+   "start": 56.64,
+   "end": 60.38,
+   "highlight": [
+    "potensi besar",
+    "hari ini"
+   ],
+   "words": [
+    {
+     "w": "Jadi,",
+     "s": 56.64,
+     "e": 57.06
+    },
+    {
+     "w": "potensi",
+     "s": 57.44,
+     "e": 57.88
+    },
+    {
+     "w": "besar",
+     "s": 57.88,
+     "e": 58.04
+    },
+    {
+     "w": "apa",
+     "s": 58.04,
+     "e": 58.48
+    },
+    {
+     "w": "yang",
+     "s": 58.48,
+     "e": 58.72
+    },
+    {
+     "w": "mau",
+     "s": 58.72,
+     "e": 58.86
+    },
+    {
+     "w": "kalian",
+     "s": 58.86,
+     "e": 59.1
+    },
+    {
+     "w": "kembangkan",
+     "s": 59.1,
+     "e": 59.62
+    },
+    {
+     "w": "mulai",
+     "s": 59.62,
+     "e": 60.02
+    },
+    {
+     "w": "hari",
+     "s": 60.02,
+     "e": 60.2
+    },
+    {
+     "w": "ini?",
+     "s": 60.2,
+     "e": 60.38
+    }
+   ]
+  }
+ ]
+}

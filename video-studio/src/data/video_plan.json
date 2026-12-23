@@ -1,0 +1,1025 @@
+{
+  "title": "Umur 18 Tahun Jadi Profesor: Kisah Nathan Thomas",
+  "channel_name": "STORY Q",
+  "has_audio": true,
+  "total_duration_sec": 56.39,
+  "scenes": [
+    {
+      "id": 1,
+      "backdrop": "warm_cream",
+      "pill_title": "Profesor Termuda",
+      "narration": "Pernah ngebayangin gak, di saat umur delapan belas tahun kita masih pusing mikirin ujian sekolah, ada remaja yang justru udah berdiri tegak jadi profesor di kampus?",
+      "visual_concept": "Animasi karakter remaja berkaus kasual dengan ransel sekolah perlahan bertransformasi menjadi akademisi berblazer rapi yang memegang kapur tulis di depan podium universitas.",
+      "center_headline": "Nathan Thomas",
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#FEF3C7'/><g id='bg-props'><rect x='50' y='200' width='440' height='260' rx='18' fill='#1E293B' stroke='#0F172A' stroke-width='3.5'/><rect x='65' y='215' width='410' height='230' rx='10' fill='#047857' stroke='#0F172A' stroke-width='3.5'/><path d='M90 280 L180 280 M90 320 L150 320 M360 270 L430 330 M430 270 L360 330' stroke='#A7F3D0' stroke-width='3.5' stroke-linecap='round'/><circle cx='270' cy='310' r='35' fill='none' stroke='#A7F3D0' stroke-width='3.5' stroke-dasharray='8 6'/></g><g id='signal-lines'><path d='M200 480 Q215 450 240 460' fill='none' stroke='#F59E0B' stroke-width='3.5' stroke-linecap='round'/><path d='M340 470 Q325 440 300 450' fill='none' stroke='#F59E0B' stroke-width='3.5' stroke-linecap='round'/><line x1='120' y1='490' x2='120' y2='530' stroke='#0F172A' stroke-width='3.5' stroke-dasharray='6 6'/></g><g id='main-subject'><rect x='170' y='530' width='200' height='240' rx='16' fill='#92400E' stroke='#0F172A' stroke-width='3.5'/><rect x='190' y='550' width='160' height='190' rx='8' fill='#B45309' stroke='#0F172A' stroke-width='3.5'/><path d='M235 530 L235 770 M305 530 L305 770' stroke='#0F172A' stroke-width='3.5'/><circle cx='270' cy='360' r='52' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M225 355 Q270 295 315 355' fill='#374151' stroke='#0F172A' stroke-width='3.5'/><circle cx='253' cy='362' r='6' fill='#0F172A'/><circle cx='287' cy='362' r='6' fill='#0F172A'/><path d='M262 382 Q270 392 278 382' fill='none' stroke='#0F172A' stroke-width='3.5' stroke-linecap='round'/><path d='M215 412 Q270 425 325 412 L345 540 L195 540 Z' fill='#1E3A8A' stroke='#0F172A' stroke-width='3.5'/><polygon points='270,430 252,490 270,515 288,490' fill='#DC2626' stroke='#0F172A' stroke-width='3.5'/><path d='M245 420 L270 460 L295 420' fill='#FFFFFF' stroke='#0F172A' stroke-width='3.5'/><path d='M325 460 L365 490 L355 505 L315 475 Z' fill='#1E3A8A' stroke='#0F172A' stroke-width='3.5'/><rect x='360' y='490' width='14' height='26' rx='4' transform='rotate(25 360 490)' fill='#F8FAFC' stroke='#0F172A' stroke-width='3.5'/></g></svg>",
+      "camera": {
+        "start_scale": 1.05,
+        "end_scale": 1.25,
+        "focus_x": 270,
+        "focus_y": 440
+      },
+      "pulses": [
+        {
+          "x": 372,
+          "y": 500,
+          "color": "#F97316",
+          "delay_sec": 1.2
+        },
+        {
+          "x": 270,
+          "y": 360,
+          "color": "#38BDF8",
+          "delay_sec": 2.1
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Gelar Dosen",
+          "target_x": 320,
+          "target_y": 440,
+          "label_x": 380,
+          "label_y": 410,
+          "delay_sec": 1.6
+        }
+      ],
+      "start_sec": 0.0,
+      "duration_sec": 18.94
+    },
+    {
+      "id": 2,
+      "backdrop": "desk_teal",
+      "pill_title": "Lompatan Waktu",
+      "narration": "Kenalin Nathan Thomas, pemuda yang membalikkan pandangan dunia tentang batas usia akademis dengan menuntaskan pendidikan bertahun-tahun lebih awal.",
+      "visual_concept": "Kalender dinding dengan lembaran tanggal berhamburan terbang cepat ke udara, di samping tumpukan buku-buku sains tebal yang otomatis tercoret tanda centang hijau satu per satu.",
+      "center_headline": null,
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#0D9488'/><g id='bg-props'><line x1='60' y1='730' x2='480' y2='730' stroke='#0F172A' stroke-width='5' stroke-linecap='round'/><rect x='80' y='730' width='380' height='40' rx='6' fill='#115E59' stroke='#0F172A' stroke-width='3.5'/><rect x='110' y='230' width='170' height='190' rx='14' fill='#F8FAFC' stroke='#0F172A' stroke-width='3.5'/><rect x='110' y='230' width='170' height='48' rx='14' fill='#EF4444' stroke='#0F172A' stroke-width='3.5'/><circle cx='145' cy='254' r='7' fill='#FFFFFF' stroke='#0F172A' stroke-width='2'/><circle cx='245' cy='254' r='7' fill='#FFFFFF' stroke='#0F172A' stroke-width='2'/><rect x='140' y='305' width='110' height='85' rx='8' fill='#E2E8F0'/></g><g id='signal-lines'><path d='M250 290 Q340 280 370 340' fill='none' stroke='#FCD34D' stroke-width='3.5' stroke-dasharray='8 8'/><path d='M280 340 Q380 330 410 400' fill='none' stroke='#FCD34D' stroke-width='3.5' stroke-dasharray='8 8'/></g><g id='main-subject'><rect x='220' y='660' width='210' height='55' rx='8' fill='#3B82F6' stroke='#0F172A' stroke-width='3.5'/><rect x='240' y='600' width='190' height='60' rx='8' fill='#F59E0B' stroke='#0F172A' stroke-width='3.5'/><rect x='210' y='540' width='200' height='60' rx='8' fill='#10B981' stroke='#0F172A' stroke-width='3.5'/><rect x='230' y='480' width='170' height='60' rx='8' fill='#8B5CF6' stroke='#0F172A' stroke-width='3.5'/><circle cx='390' cy='630' r='16' fill='#10B981' stroke='#0F172A' stroke-width='3'/><path d='M383 630 L388 636 L398 623' fill='none' stroke='#FFFFFF' stroke-width='3.5' stroke-linecap='round'/><circle cx='380' cy='570' r='16' fill='#10B981' stroke='#0F172A' stroke-width='3'/><path d='M373 570 L378 576 L388 563' fill='none' stroke='#FFFFFF' stroke-width='3.5' stroke-linecap='round'/><circle cx='370' cy='510' r='16' fill='#10B981' stroke='#0F172A' stroke-width='3'/><path d='M363 510 L368 516 L378 503' fill='none' stroke='#FFFFFF' stroke-width='3.5' stroke-linecap='round'/></g><g id='actor-moving'><rect x='-35' y='-45' width='70' height='90' rx='8' fill='#FFFFFF' stroke='#0F172A' stroke-width='3.5'/><line x1='-20' y1='-20' x2='20' y2='-20' stroke='#CBD5E1' stroke-width='3.5'/><line x1='-20' y1='0' x2='15' y2='0' stroke='#CBD5E1' stroke-width='3.5'/><line x1='-20' y1='20' x2='10' y2='20' stroke='#CBD5E1' stroke-width='3.5'/><circle cx='15' cy='22' r='6' fill='#EF4444'/></g></svg>",
+      "camera": {
+        "start_scale": 1.0,
+        "end_scale": 1.2,
+        "focus_x": 300,
+        "focus_y": 500
+      },
+      "pulses": [
+        {
+          "x": 370,
+          "y": 510,
+          "color": "#38BDF8",
+          "delay_sec": 1.5
+        },
+        {
+          "x": 200,
+          "y": 320,
+          "color": "#F97316",
+          "delay_sec": 2.2
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Lulus Cepat",
+          "target_x": 300,
+          "target_y": 530,
+          "label_x": 160,
+          "label_y": 480,
+          "delay_sec": 1.4
+        }
+      ],
+      "actor_move": {
+        "from_x": 220,
+        "from_y": 340,
+        "to_x": 420,
+        "to_y": 280,
+        "hop_height": 35,
+        "start_sec": 0.8,
+        "end_sec": 2.6
+      },
+      "start_sec": 18.94,
+      "duration_sec": 1.0
+    },
+    {
+      "id": 3,
+      "backdrop": "desk_teal",
+      "pill_title": "Akselerasi Murni",
+      "narration": "Bukan sulap, sejak dini Nathan terbiasa melahap konsep-konsep rumit secara mandiri saat anak seusianya masih sibuk main game seharian.",
+      "visual_concept": "Nathan kecil bertransisi membesar sambil terus membaca tumpukan ensiklopedia, dengan ilustrasi rumus matematika dan struktur molekul yang melayang mengelilingi kepalanya seperti orbit planet.",
+      "center_headline": null,
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#115E59'/><g id='bg-props'><ellipse cx='270' cy='430' rx='190' ry='70' fill='none' stroke='#2DD4BF' stroke-width='3.5' stroke-dasharray='10 10'/><ellipse cx='270' cy='430' rx='130' ry='160' fill='none' stroke='#FBBF24' stroke-width='3.5' stroke-dasharray='8 6' transform='rotate(25 270 430)'/><circle cx='100' cy='400' r='18' fill='#F43F5E' stroke='#0F172A' stroke-width='3.5'/><circle cx='410' cy='360' r='24' fill='#38BDF8' stroke='#0F172A' stroke-width='3.5'/><line x1='395' y1='360' x2='425' y2='360' stroke='#FFFFFF' stroke-width='3'/><circle cx='200' cy='280' r='14' fill='#A855F7' stroke='#0F172A' stroke-width='3.5'/></g><g id='signal-lines'><path d='M160 520 C180 470 210 460 230 480' fill='none' stroke='#FCD34D' stroke-width='3.5' stroke-dasharray='5 5'/><path d='M380 500 C350 460 320 480 300 450' fill='none' stroke='#FCD34D' stroke-width='3.5' stroke-dasharray='5 5'/></g><g id='main-subject'><rect x='130' y='650' width='280' height='45' rx='6' fill='#047857' stroke='#0F172A' stroke-width='3.5'/><rect x='150' y='605' width='240' height='45' rx='6' fill='#1E40AF' stroke='#0F172A' stroke-width='3.5'/><rect x='170' y='560' width='200' height='45' rx='6' fill='#B45309' stroke='#0F172A' stroke-width='3.5'/><circle cx='270' cy='420' r='54' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M220 400 Q265 340 315 400' fill='#475569' stroke='#0F172A' stroke-width='3.5'/><circle cx='254' cy='425' r='6' fill='#0F172A'/><circle cx='286' cy='425' r='6' fill='#0F172A'/><path d='M264 445 Q270 452 276 445' fill='none' stroke='#0F172A' stroke-width='3.5' stroke-linecap='round'/><path d='M225 470 C240 540 300 540 315 470 Z' fill='#EA580C' stroke='#0F172A' stroke-width='3.5'/><polygon points='230,520 270,555 270,525' fill='#FFFFFF' stroke='#0F172A' stroke-width='3.5'/><polygon points='310,520 270,555 270,525' fill='#E2E8F0' stroke='#0F172A' stroke-width='3.5'/></g></svg>",
+      "camera": {
+        "start_scale": 1.05,
+        "end_scale": 1.3,
+        "focus_x": 270,
+        "focus_y": 470
+      },
+      "pulses": [
+        {
+          "x": 270,
+          "y": 420,
+          "color": "#38BDF8",
+          "delay_sec": 1.0
+        },
+        {
+          "x": 410,
+          "y": 360,
+          "color": "#F97316",
+          "delay_sec": 2.0
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Ototak Belajar",
+          "target_x": 270,
+          "target_y": 400,
+          "label_x": 160,
+          "label_y": 350,
+          "delay_sec": 1.5
+        }
+      ],
+      "start_sec": 19.94,
+      "duration_sec": 8.74
+    },
+    {
+      "id": 4,
+      "backdrop": "grid_blueprint",
+      "pill_title": "Rekor Dunia",
+      "narration": "Tepat di usianya yang ke delapan belas, ia resmi ditunjuk mengajar di tingkat perguruan tinggi dan mencatatkan namanya dalam sejarah dunia.",
+      "visual_concept": "Sebuah ijazah besar bergulung terbuka dengan efek kilau emas, diikuti stempel merah bertuliskan Profesor Termuda yang mendarat tegas di tengah layar dengan getaran dinamis.",
+      "center_headline": "Rekor Akademis Dunia",
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#0F172A'/><g id='bg-props'><pattern id='grid-pattern' width='40' height='40' patternUnits='userSpaceOnUse'><path d='M 40 0 L 0 0 0 40' fill='none' stroke='#1E293B' stroke-width='1.5'/></pattern><rect width='540' height='960' fill='url(#grid-pattern)'/><line x1='70' y1='220' x2='470' y2='220' stroke='#0284C7' stroke-width='3.5' stroke-dasharray='10 6'/><line x1='70' y1='740' x2='470' y2='740' stroke='#0284C7' stroke-width='3.5' stroke-dasharray='10 6'/></g><g id='signal-lines'><polygon points='270,260 280,285 305,290 285,305 290,330 270,315 250,330 255,305 235,290 260,285' fill='#FBBF24' stroke='#0F172A' stroke-width='3.5'/><line x1='120' y1='340' x2='150' y2='310' stroke='#38BDF8' stroke-width='3.5'/><line x1='420' y1='340' x2='390' y2='310' stroke='#38BDF8' stroke-width='3.5'/></g><g id='main-subject'><rect x='110' y='320' width='320' height='360' rx='20' fill='#FEF3C7' stroke='#0F172A' stroke-width='3.5'/><rect x='130' y='340' width='280' height='320' rx='12' fill='#FFFBEB' stroke='#0F172A' stroke-width='3.5'/><line x1='170' y1='400' x2='370' y2='400' stroke='#CBD5E1' stroke-width='5' stroke-linecap='round'/><line x1='170' y1='430' x2='340' y2='430' stroke='#CBD5E1' stroke-width='5' stroke-linecap='round'/><line x1='170' y1='460' x2='360' y2='460' stroke='#CBD5E1' stroke-width='5' stroke-linecap='round'/><polygon points='270,490 295,530 245,530' fill='#D97706' stroke='#0F172A' stroke-width='3.5'/><polygon points='270,550 295,510 245,510' fill='#F59E0B' stroke='#0F172A' stroke-width='3.5'/><circle cx='270' cy='580' r='48' fill='#EF4444' stroke='#0F172A' stroke-width='3.5'/><circle cx='270' cy='580' r='38' fill='none' stroke='#FCA5A5' stroke-width='3' stroke-dasharray='6 5'/><polygon points='270,560 276,575 292,575 279,585 284,600 270,590 256,600 261,585 248,575 264,575' fill='#FFFFFF' stroke='#0F172A' stroke-width='2.5'/><path d='M245 615 L230 670 L255 650 L270 670 L260 615' fill='#DC2626' stroke='#0F172A' stroke-width='3.5'/></g></svg>",
+      "camera": {
+        "start_scale": 1.1,
+        "end_scale": 1.35,
+        "focus_x": 270,
+        "focus_y": 520
+      },
+      "pulses": [
+        {
+          "x": 270,
+          "y": 580,
+          "color": "#F97316",
+          "delay_sec": 1.1
+        },
+        {
+          "x": 270,
+          "y": 295,
+          "color": "#38BDF8",
+          "delay_sec": 2.2
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Rekor Dunia",
+          "target_x": 270,
+          "target_y": 580,
+          "label_x": 390,
+          "label_y": 590,
+          "delay_sec": 1.3
+        }
+      ],
+      "timeline_nodes": [
+        {
+          "label": "Gelar Cepat",
+          "color": "cyan",
+          "delay_sec": 0.8
+        },
+        {
+          "label": "Sumpah Kampus",
+          "color": "orange",
+          "delay_sec": 1.8
+        },
+        {
+          "label": "Rekor Sejarah",
+          "color": "cyan",
+          "delay_sec": 2.8
+        }
+      ],
+      "start_sec": 28.68,
+      "duration_sec": 4.82
+    },
+    {
+      "id": 5,
+      "backdrop": "deep_navy",
+      "pill_title": "Rahasia Otak",
+      "narration": "Riset menunjukkan ini bukan sekadar faktor genetik jenius, tapi kemampuan fokus mendalam dan metode penyerapan materi berbasis rasa penasaran murni.",
+      "visual_concept": "Diagram kepala manusia neon transparan memperlihatkan jaringan saraf otak yang saling terhubung cepat, disertai roda gigi presisi dan meteran fokus belajar yang menyentuh angka seratus persen.",
+      "center_headline": null,
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#0B1329'/><g id='bg-props'><circle cx='270' cy='460' r='180' fill='#1E293B' opacity='0.4' stroke='#38BDF8' stroke-width='2' stroke-dasharray='10 8'/><rect x='100' y='680' width='340' height='36' rx='18' fill='#1E293B' stroke='#0F172A' stroke-width='3.5'/><rect x='106' y='685' width='328' height='26' rx='13' fill='#10B981' stroke='#0F172A' stroke-width='2'/><circle cx='420' cy='698' r='18' fill='#FBBF24' stroke='#0F172A' stroke-width='3'/></g><g id='signal-lines'><path d='M230 400 L280 430 L320 390 L340 440' fill='none' stroke='#38BDF8' stroke-width='3.5' stroke-linecap='round'/><circle cx='230' cy='400' r='7' fill='#38BDF8' stroke='#0F172A' stroke-width='2'/><circle cx='280' cy='430' r='7' fill='#F59E0B' stroke='#0F172A' stroke-width='2'/><circle cx='320' cy='390' r='7' fill='#38BDF8' stroke='#0F172A' stroke-width='2'/><circle cx='340' cy='440' r='7' fill='#F59E0B' stroke='#0F172A' stroke-width='2'/><path d='M250 490 L290 510 L330 480' fill='none' stroke='#38BDF8' stroke-width='3.5' stroke-linecap='round'/><circle cx='250' cy='490' r='6' fill='#38BDF8' stroke='#0F172A' stroke-width='2'/><circle cx='290' cy='510' r='6' fill='#10B981' stroke='#0F172A' stroke-width='2'/><circle cx='330' cy='480' r='6' fill='#38BDF8' stroke='#0F172A' stroke-width='2'/></g><g id='main-subject'><path d='M200 580 C180 500 170 380 250 330 C340 280 410 350 400 450 C395 500 370 540 370 600 L270 600 Z' fill='#1E3A8A' opacity='0.7' stroke='#38BDF8' stroke-width='3.5'/><circle cx='260' cy='360' r='26' fill='#38BDF8' stroke='#0F172A' stroke-width='3.5'/><circle cx='260' cy='360' r='10' fill='#0B1329'/><path d='M260 330 L260 390 M230 360 L290 360' stroke='#0F172A' stroke-width='3.5'/><circle cx='330' cy='420' r='20' fill='#F59E0B' stroke='#0F172A' stroke-width='3.5'/><circle cx='330' cy='420' r='7' fill='#0B1329'/><path d='M330 395 L330 445 M305 420 L355 420' stroke='#0F172A' stroke-width='3.5'/></g></svg>",
+      "camera": {
+        "start_scale": 1.05,
+        "end_scale": 1.35,
+        "focus_x": 280,
+        "focus_y": 480
+      },
+      "pulses": [
+        {
+          "x": 260,
+          "y": 360,
+          "color": "#38BDF8",
+          "delay_sec": 0.9
+        },
+        {
+          "x": 420,
+          "y": 698,
+          "color": "#F97316",
+          "delay_sec": 2.0
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Fokus Maksimal",
+          "target_x": 280,
+          "target_y": 430,
+          "label_x": 160,
+          "label_y": 320,
+          "delay_sec": 1.4
+        }
+      ],
+      "timeline_nodes": [
+        {
+          "label": "Minat Murni",
+          "color": "cyan",
+          "delay_sec": 0.8
+        },
+        {
+          "label": "Deep Focus",
+          "color": "orange",
+          "delay_sec": 1.8
+        },
+        {
+          "label": "Asimilasi Cepat",
+          "color": "cyan",
+          "delay_sec": 2.7
+        }
+      ],
+      "start_sec": 33.5,
+      "duration_sec": 8.78
+    },
+    {
+      "id": 6,
+      "backdrop": "deep_navy",
+      "pill_title": "Suasana Kuliah",
+      "narration": "Bisa kamu bayangin ekspresi para mahasiswa yang lebih tua saat dosen pengajar mereka ternyata masih berwajah remaja polos.",
+      "visual_concept": "Barisan mahasiswa dewasa di ruang kuliah bertingkat tampak melongo kagum sambil menggaruk kepala, menatap podium tempat Nathan menjelaskan formula kompleks di papan interaktif dengan sangat lihai.",
+      "center_headline": null,
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#0F172A'/><g id='bg-props'><rect x='70' y='210' width='400' height='220' rx='16' fill='#1E293B' stroke='#0F172A' stroke-width='3.5'/><line x1='100' y1='260' x2='220' y2='260' stroke='#38BDF8' stroke-width='3.5' stroke-linecap='round'/><path d='M100 310 L150 280 L200 330 L250 290' fill='none' stroke='#F59E0B' stroke-width='3.5' stroke-linecap='round'/><circle cx='380' cy='310' r='40' fill='none' stroke='#10B981' stroke-width='3.5' stroke-dasharray='10 6'/></g><g id='signal-lines'><path d='M140 500 Q150 460 170 480' fill='none' stroke='#FCD34D' stroke-width='3.5'/><path d='M390 500 Q400 460 420 480' fill='none' stroke='#FCD34D' stroke-width='3.5'/><circle cx='180' cy='460' r='5' fill='#FBBF24'/><circle cx='430' cy='460' r='5' fill='#FBBF24'/></g><g id='main-subject'><rect x='90' y='610' width='360' height='90' rx='12' fill='#334155' stroke='#0F172A' stroke-width='3.5'/><circle cx='150' cy='540' r='36' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M120 530 Q150 490 180 520' fill='#64748B' stroke='#0F172A' stroke-width='3.5'/><circle cx='140' cy='545' r='5' fill='#0F172A'/><circle cx='160' cy='545' r='5' fill='#0F172A'/><ellipse cx='150' cy='562' rx='8' ry='6' fill='#0F172A'/><circle cx='390' cy='540' r='36' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M360 520 Q390 490 420 530' fill='#475569' stroke='#0F172A' stroke-width='3.5'/><circle cx='380' cy='545' r='5' fill='#0F172A'/><circle cx='400' cy='545' r='5' fill='#0F172A'/><ellipse cx='390' cy='562' rx='8' ry='6' fill='#0F172A'/><rect x='220' y='360' width='100' height='130' rx='10' fill='#2563EB' stroke='#0F172A' stroke-width='3.5'/><circle cx='270' cy='310' r='35' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M240 305 Q270 270 300 305' fill='#1E293B' stroke='#0F172A' stroke-width='3.5'/><path d='M285 365 L320 340' stroke='#0F172A' stroke-width='4' stroke-linecap='round'/></g></svg>",
+      "camera": {
+        "start_scale": 1.05,
+        "end_scale": 1.25,
+        "focus_x": 270,
+        "focus_y": 480
+      },
+      "pulses": [
+        {
+          "x": 270,
+          "y": 310,
+          "color": "#38BDF8",
+          "delay_sec": 1.0
+        },
+        {
+          "x": 150,
+          "y": 540,
+          "color": "#F97316",
+          "delay_sec": 2.1
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Dosen Muda",
+          "target_x": 270,
+          "target_y": 340,
+          "label_x": 160,
+          "label_y": 300,
+          "delay_sec": 1.3
+        }
+      ],
+      "start_sec": 42.28,
+      "duration_sec": 6.54
+    },
+    {
+      "id": 7,
+      "backdrop": "warm_cream",
+      "pill_title": "Refleksi Diri",
+      "narration": "Kalau batasan usia terbukti cuma angka di atas kertas, potensi tersembunyi apa nih yang selama ini belum berani kamu keluarin?",
+      "visual_concept": "Karakter penonton sedang bercermin di meja kerja yang hangat, menatap pantulan dirinya sendiri yang tampak memancarkan aura potensi bercahaya dengan tanda tanya interaktif di atasnya.",
+      "center_headline": null,
+      "svg_scene": "<svg style=\"width:100%;height:100%\"  xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 960'><style>#actor-moving{transform:translate(var(--ax,270px),var(--ay,480px)) scale(var(--ascale,1));}#bg-props{transform:translateY(var(--bob,0px));}#signal-lines path,#signal-lines line{stroke-dasharray:500;stroke-dashoffset:var(--draw,500);}</style><rect width='540' height='960' fill='#FEF3C7'/><g id='bg-props'><rect x='70' y='640' width='400' height='120' rx='12' fill='#D97706' stroke='#0F172A' stroke-width='3.5'/><rect x='90' y='655' width='110' height='80' rx='6' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><circle cx='410' cy='670' r='20' fill='#F97316' stroke='#0F172A' stroke-width='3.5'/></g><g id='signal-lines'><path d='M270 210 Q285 240 270 260' fill='none' stroke='#F59E0B' stroke-width='4' stroke-linecap='round'/><circle cx='270' cy='280' r='5' fill='#F59E0B'/><path d='M160 340 C140 290 200 240 230 250' fill='none' stroke='#FBBF24' stroke-width='3.5' stroke-dasharray='6 6'/><path d='M380 340 C400 290 340 240 310 250' fill='none' stroke='#FBBF24' stroke-width='3.5' stroke-dasharray='6 6'/></g><g id='main-subject'><ellipse cx='270' cy='430' rx='130' ry='170' fill='#E0F2FE' stroke='#0F172A' stroke-width='5'/><ellipse cx='270' cy='430' rx='110' ry='150' fill='#BAE6FD' stroke='#0F172A' stroke-width='3.5'/><path d='M230 420 L245 350 L270 330 L295 350 L310 420 Z' fill='#38BDF8' opacity='0.7'/><circle cx='270' cy='400' r='45' fill='#FDE68A' stroke='#0F172A' stroke-width='3.5'/><path d='M235 390 Q270 345 305 390' fill='#1E293B' stroke='#0F172A' stroke-width='3.5'/><circle cx='255' cy='405' r='6' fill='#0F172A'/><circle cx='285' cy='405' r='6' fill='#0F172A'/><path d='M260 425 Q270 435 280 425' fill='none' stroke='#0F172A' stroke-width='3.5' stroke-linecap='round'/><path d='M215 480 C235 445 305 445 325 480 L340 560 L200 560 Z' fill='#0284C7' stroke='#0F172A' stroke-width='3.5'/><polygon points='270,300 280,320 300,320 285,335 290,355 270,342 250,355 255,335 240,320 260,320' fill='#FBBF24' stroke='#0F172A' stroke-width='3'/></g></svg>",
+      "camera": {
+        "start_scale": 1.05,
+        "end_scale": 1.3,
+        "focus_x": 270,
+        "focus_y": 430
+      },
+      "pulses": [
+        {
+          "x": 270,
+          "y": 280,
+          "color": "#F97316",
+          "delay_sec": 1.1
+        },
+        {
+          "x": 270,
+          "y": 400,
+          "color": "#38BDF8",
+          "delay_sec": 2.2
+        }
+      ],
+      "callouts": [
+        {
+          "label": "Potensimu",
+          "target_x": 270,
+          "target_y": 340,
+          "label_x": 380,
+          "label_y": 320,
+          "delay_sec": 1.4
+        }
+      ],
+      "start_sec": 48.82,
+      "duration_sec": 7.172
+    }
+  ],
+  "words": [
+    {
+      "word": "Dalam",
+      "start": 13.46,
+      "end": 13.98
+    },
+    {
+      "word": "bakarnya",
+      "start": 13.98,
+      "end": 14.5
+    },
+    {
+      "word": "penjelaskan特別",
+      "start": 14.5,
+      "end": 17.66
+    },
+    {
+      "word": "terali,",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "kita",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "juga",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "perlu",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "ingatkan",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "ada",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "satu",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "pelancara",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "yang",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "lebih",
+      "start": 17.66,
+      "end": 17.66
+    },
+    {
+      "word": "baik",
+      "start": 17.66,
+      "end": 18.02
+    },
+    {
+      "word": "pada",
+      "start": 18.02,
+      "end": 18.38
+    },
+    {
+      "word": "masyarakat",
+      "start": 18.38,
+      "end": 18.38
+    },
+    {
+      "word": "yang",
+      "start": 18.38,
+      "end": 18.44
+    },
+    {
+      "word": "di",
+      "start": 18.44,
+      "end": 18.44
+    },
+    {
+      "word": "-oblkel.",
+      "start": 18.44,
+      "end": 18.44
+    },
+    {
+      "word": "Tapi,",
+      "start": 18.44,
+      "end": 18.72
+    },
+    {
+      "word": "masyarakat",
+      "start": 18.72,
+      "end": 18.74
+    },
+    {
+      "word": "itu",
+      "start": 18.74,
+      "end": 18.74
+    },
+    {
+      "word": "belum",
+      "start": 18.74,
+      "end": 18.74
+    },
+    {
+      "word": "berbuka",
+      "start": 18.74,
+      "end": 18.74
+    },
+    {
+      "word": "kepercayaan.",
+      "start": 18.74,
+      "end": 18.86
+    },
+    {
+      "word": "Jadi,",
+      "start": 18.86,
+      "end": 18.86
+    },
+    {
+      "word": "masyarakat",
+      "start": 18.86,
+      "end": 18.86
+    },
+    {
+      "word": "itu",
+      "start": 18.86,
+      "end": 18.86
+    },
+    {
+      "word": "harus",
+      "start": 18.86,
+      "end": 18.86
+    },
+    {
+      "word": "tidak",
+      "start": 18.86,
+      "end": 18.86
+    },
+    {
+      "word": "menerima",
+      "start": 18.86,
+      "end": 18.88
+    },
+    {
+      "word": "kamu",
+      "start": 18.88,
+      "end": 18.96
+    },
+    {
+      "word": "kembali",
+      "start": 18.96,
+      "end": 19.04
+    },
+    {
+      "word": "dan",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "melihat",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "kemungkinan",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "sekarang.",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "Jangan",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "seperti",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "itu",
+      "start": 19.04,
+      "end": 19.04
+    },
+    {
+      "word": "sih.",
+      "start": 19.04,
+      "end": 19.22
+    },
+    {
+      "word": "Sebenarnya",
+      "start": 19.48,
+      "end": 19.88
+    },
+    {
+      "word": "ini,",
+      "start": 19.88,
+      "end": 19.94
+    },
+    {
+      "word": "ini",
+      "start": 20.24,
+      "end": 21.18
+    },
+    {
+      "word": "sebabnya",
+      "start": 21.18,
+      "end": 21.48
+    },
+    {
+      "word": "pusing",
+      "start": 21.48,
+      "end": 22.0
+    },
+    {
+      "word": "uji",
+      "start": 22.0,
+      "end": 22.98
+    },
+    {
+      "word": "dan",
+      "start": 22.98,
+      "end": 23.16
+    },
+    {
+      "word": "sekolah,",
+      "start": 23.16,
+      "end": 23.24
+    },
+    {
+      "word": "saya",
+      "start": 23.92,
+      "end": 24.44
+    },
+    {
+      "word": "sudah",
+      "start": 24.44,
+      "end": 24.68
+    },
+    {
+      "word": "bahkan",
+      "start": 24.68,
+      "end": 24.68
+    },
+    {
+      "word": "memenuhi",
+      "start": 24.68,
+      "end": 24.68
+    },
+    {
+      "word": "kumpulan",
+      "start": 24.68,
+      "end": 24.68
+    },
+    {
+      "word": "yang",
+      "start": 24.68,
+      "end": 24.68
+    },
+    {
+      "word": "tidak",
+      "start": 24.68,
+      "end": 24.68
+    },
+    {
+      "word": "disibuk.",
+      "start": 24.68,
+      "end": 24.94
+    },
+    {
+      "word": "Dalam",
+      "start": 26.38,
+      "end": 26.56
+    },
+    {
+      "word": "itu,",
+      "start": 26.56,
+      "end": 26.56
+    },
+    {
+      "word": "saya",
+      "start": 28.22,
+      "end": 28.44
+    },
+    {
+      "word": "terbuka",
+      "start": 28.44,
+      "end": 28.6
+    },
+    {
+      "word": "dengan",
+      "start": 28.6,
+      "end": 28.6
+    },
+    {
+      "word": "masyarakat",
+      "start": 28.6,
+      "end": 28.7
+    },
+    {
+      "word": "yang",
+      "start": 28.7,
+      "end": 28.7
+    },
+    {
+      "word": "bisa",
+      "start": 28.7,
+      "end": 28.96
+    },
+    {
+      "word": "dibuat",
+      "start": 28.96,
+      "end": 29.56
+    },
+    {
+      "word": "dan",
+      "start": 29.56,
+      "end": 29.56
+    },
+    {
+      "word": "senjata",
+      "start": 29.56,
+      "end": 29.62
+    },
+    {
+      "word": "sederhana.",
+      "start": 29.62,
+      "end": 29.62
+    },
+    {
+      "word": "di",
+      "start": 29.62,
+      "end": 29.78
+    },
+    {
+      "word": "tingkat",
+      "start": 29.78,
+      "end": 30.16
+    },
+    {
+      "word": "perguruan",
+      "start": 30.16,
+      "end": 30.54
+    },
+    {
+      "word": "tinggi",
+      "start": 30.54,
+      "end": 31.12
+    },
+    {
+      "word": "dan",
+      "start": 31.12,
+      "end": 31.36
+    },
+    {
+      "word": "mencatatkan",
+      "start": 31.36,
+      "end": 32.02
+    },
+    {
+      "word": "namanya",
+      "start": 32.02,
+      "end": 32.4
+    },
+    {
+      "word": "dalam",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "word": "sejarah",
+      "start": 32.6,
+      "end": 33.08
+    },
+    {
+      "word": "dunia.",
+      "start": 33.08,
+      "end": 33.42
+    },
+    {
+      "word": "Riset",
+      "start": 33.92,
+      "end": 34.26
+    },
+    {
+      "word": "menunjukkan,",
+      "start": 34.26,
+      "end": 34.82
+    },
+    {
+      "word": "ini",
+      "start": 35.14,
+      "end": 35.28
+    },
+    {
+      "word": "bukan",
+      "start": 35.28,
+      "end": 35.46
+    },
+    {
+      "word": "sekadar",
+      "start": 35.46,
+      "end": 35.84
+    },
+    {
+      "word": "faktor",
+      "start": 35.84,
+      "end": 36.18
+    },
+    {
+      "word": "genetik",
+      "start": 36.18,
+      "end": 36.58
+    },
+    {
+      "word": "genius,",
+      "start": 36.58,
+      "end": 36.84
+    },
+    {
+      "word": "tapi",
+      "start": 37.28,
+      "end": 37.56
+    },
+    {
+      "word": "kemampuan",
+      "start": 37.56,
+      "end": 38.04
+    },
+    {
+      "word": "fokus",
+      "start": 38.04,
+      "end": 38.42
+    },
+    {
+      "word": "mendalam",
+      "start": 38.42,
+      "end": 38.9
+    },
+    {
+      "word": "dan",
+      "start": 38.9,
+      "end": 39.14
+    },
+    {
+      "word": "metode",
+      "start": 39.14,
+      "end": 39.52
+    },
+    {
+      "word": "penyerapan",
+      "start": 39.52,
+      "end": 39.96
+    },
+    {
+      "word": "materi",
+      "start": 39.96,
+      "end": 40.44
+    },
+    {
+      "word": "berbasis",
+      "start": 40.44,
+      "end": 40.96
+    },
+    {
+      "word": "rasa",
+      "start": 40.96,
+      "end": 41.28
+    },
+    {
+      "word": "penasaran",
+      "start": 41.28,
+      "end": 41.82
+    },
+    {
+      "word": "murni.",
+      "start": 41.82,
+      "end": 42.2
+    },
+    {
+      "word": "Bisa",
+      "start": 42.9,
+      "end": 43.18
+    },
+    {
+      "word": "kamu",
+      "start": 43.18,
+      "end": 43.34
+    },
+    {
+      "word": "bayangin",
+      "start": 43.34,
+      "end": 43.74
+    },
+    {
+      "word": "ekspresi",
+      "start": 43.74,
+      "end": 44.3
+    },
+    {
+      "word": "para",
+      "start": 44.3,
+      "end": 44.5
+    },
+    {
+      "word": "masiswa",
+      "start": 44.5,
+      "end": 45.08
+    },
+    {
+      "word": "yang",
+      "start": 45.08,
+      "end": 45.2
+    },
+    {
+      "word": "lebih",
+      "start": 45.2,
+      "end": 45.44
+    },
+    {
+      "word": "tua",
+      "start": 45.44,
+      "end": 45.7
+    },
+    {
+      "word": "saat",
+      "start": 45.7,
+      "end": 46.12
+    },
+    {
+      "word": "dosen",
+      "start": 46.12,
+      "end": 46.4
+    },
+    {
+      "word": "pengajar",
+      "start": 46.4,
+      "end": 46.78
+    },
+    {
+      "word": "mereka",
+      "start": 46.78,
+      "end": 46.98
+    },
+    {
+      "word": "ternyata",
+      "start": 46.98,
+      "end": 47.38
+    },
+    {
+      "word": "masih",
+      "start": 47.38,
+      "end": 47.62
+    },
+    {
+      "word": "berwajah",
+      "start": 47.62,
+      "end": 48.12
+    },
+    {
+      "word": "remaja",
+      "start": 48.12,
+      "end": 48.4
+    },
+    {
+      "word": "polos?",
+      "start": 48.4,
+      "end": 48.74
+    },
+    {
+      "word": "Kalau",
+      "start": 49.3,
+      "end": 49.56
+    },
+    {
+      "word": "batasan",
+      "start": 49.56,
+      "end": 49.86
+    },
+    {
+      "word": "usia",
+      "start": 49.86,
+      "end": 50.14
+    },
+    {
+      "word": "terbukti",
+      "start": 50.14,
+      "end": 50.52
+    },
+    {
+      "word": "cuma",
+      "start": 50.52,
+      "end": 50.72
+    },
+    {
+      "word": "angka",
+      "start": 50.72,
+      "end": 51.18
+    },
+    {
+      "word": "di",
+      "start": 51.18,
+      "end": 51.3
+    },
+    {
+      "word": "atas",
+      "start": 51.3,
+      "end": 51.5
+    },
+    {
+      "word": "kertas,",
+      "start": 51.5,
+      "end": 51.8
+    },
+    {
+      "word": "potensi",
+      "start": 52.36,
+      "end": 52.92
+    },
+    {
+      "word": "tersemunyi",
+      "start": 52.92,
+      "end": 53.36
+    },
+    {
+      "word": "apa",
+      "start": 53.36,
+      "end": 53.66
+    },
+    {
+      "word": "nih",
+      "start": 53.66,
+      "end": 53.84
+    },
+    {
+      "word": "yang",
+      "start": 53.84,
+      "end": 54.26
+    },
+    {
+      "word": "selama",
+      "start": 54.26,
+      "end": 54.5
+    },
+    {
+      "word": "ini",
+      "start": 54.5,
+      "end": 54.62
+    },
+    {
+      "word": "belum",
+      "start": 54.62,
+      "end": 54.8
+    },
+    {
+      "word": "berani",
+      "start": 54.8,
+      "end": 55.24
+    },
+    {
+      "word": "kamu",
+      "start": 55.24,
+      "end": 55.48
+    },
+    {
+      "word": "keluarin?",
+      "start": 55.48,
+      "end": 55.82
+    }
+  ]
+}
